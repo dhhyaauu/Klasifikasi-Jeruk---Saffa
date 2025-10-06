@@ -28,4 +28,4 @@ if st.button("Prediksi", type="primary"):
 	st.balloons()
 
 st.divider()
-st.caption("Dibuat dengan :tangerine: oleh **Adi Setiawan**")
+st.caption("Dibuat dengan :tangerine: oleh **Saffa Dhiya**")
